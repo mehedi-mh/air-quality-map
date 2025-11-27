@@ -1,0 +1,9 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Python Caches
+__pycache__/
+
+# Flask/Web related
+*.pyc
